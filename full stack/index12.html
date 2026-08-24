@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        height:100vh;
+    }
+    .div{
+        border: 2px solid black;
+        font-size: 2rem;
+    }
+    .box1{
+        background-color: rgb(203,224,224);
+        width:100%;
+        display:grid;
+        gap: 5px;
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    }
+    .box2{
+        background-color: rgb(203,224,224);
+        width:100%;
+        display:grid;
+        gap: 5px;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        margin:auto;
+    }
+    .box:hover{
+        background-color: red;
+    }
+</style>
+<body>
+    <div class>
+
+    </div>
+    <div class="box1">
+        <div class="box">React</div>
+        <div class="box">Css</div>
+        <div class="box">Html</div>
+    </div>
+    <div class="box2">
+        <div class="box">React</div>
+        <div class="box">Css</div>
+        <div class="box">Html</div>
+    </div>
+</body>
+</html>

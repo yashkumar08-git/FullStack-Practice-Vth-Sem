@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Css First class</title>
+    <style>
+        article {
+            color: red;
+            background-color: lightgreen
+        }
+        .first {
+            color: blue;
+        }
+        #second {
+            color: brown;
+        }
+        div p {
+            color: pink;
+        }
+        div.third>p {
+            background-color: aqua;
+        }
+        h6~p {
+            color: cadetblue;
+        }
+    </style>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 style="color: red;">this is my text content</h1>
+    <p style="color: green; background:lightcoral ">this is my paragraph</p>
+    
+    <article>this is an article</article>
+    <div class="first">
+        This is a div with the class "first"
+    </div>
+    <div id="second">
+        This is a div with the id "second"
+    </div>
+    <div>
+        <p>This is a paragraph inside a div.</p>
+    </div>
+    <div class="third">
+        This is a div with the class "third"
+    </div>
+    <div>
+        <p>
+            this is second child of div with class third
+        </p>
+    </div>
+    <h6>this is heading element</h6>
+    <p>this is paragraph below heading 6</p>
+    <p>this is paragraph after two line of h6 tag</p>
+    <div>this is div element</div>
+    <div class="external">
+        This is a div with the class "external"
+    </div>
+</body>
+</html>
