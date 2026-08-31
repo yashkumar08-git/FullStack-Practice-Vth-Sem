@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>3D Card</title>
+    <style>
+        .scene {
+            perspective: 600px;
+        }
+
+        .card {
+            width: 200px;
+            height: 200px;
+            background: aliceblue;
+            border: 1px solid black;
+            margin: 50px auto;
+            transition: all 0.5s;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            backface-visibility: hidden;
+        }
+
+        .card:hover {
+            transform: rotateY(-45deg) rotateX(180deg);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="scene">
+        <div class="card">
+            <h2>3D Card</h2>
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation</title>
+    <style>
+        .box{
+            border: 2px solid black;
+            background-color: lightblue;
+            height: 140px;
+            width: 140px;
+            animation: move 5s;
+            animation-iteration-count: infinite;
+            animation-direction: alternate;
+            animation-timing-function: ease-in-out;
+            /* animation-fill-mode: forwards; */
+            animation-delay: 2s;
+        }
+        @keyframes move {
+            0%{
+                background-color: black;
+                transform: translateX(0px);
+                border-radius: 0%;
+            }
+            50%{
+                background-color: brown;
+                transform: translateX(1000px);
+                border-radius: 10%;
+            }
+            100%{
+                background-color: purple;
+                transform: translateY(900px) translateX(1000px);
+                border-radius: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="box"></div>
+</body>
+</html>
